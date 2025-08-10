@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=OperationPlus
+comment1.params=operande
+comment1.target=void\ setOperande(int)
+comment2.params=e
+comment2.target=void\ execute(Entier)
+numComments=3

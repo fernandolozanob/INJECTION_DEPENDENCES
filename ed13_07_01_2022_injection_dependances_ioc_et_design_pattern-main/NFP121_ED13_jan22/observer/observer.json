@@ -1,0 +1,71 @@
+[
+  {
+    "id": "entier1",
+    "class": "observer.Entier",
+    "property.1": "valeur",
+    "property.1.param.1": 9,
+    "property.2": "observer",
+    "property.2.param.1": "observateur1",
+    "property.3": "observer",
+    "property.3.param.1": "observateur2"
+  },
+  {
+    "id": "observateur1",
+    "class": "observer.EntierObserver",
+    "property.1": "nom",
+    "property.1.param.1": "obs_1"
+  },
+  {
+    "id": "observateur2",
+    "class": "observer.EntierObserver",
+    "property.1": "nom",
+    "property.1.param.1": "obs_2"
+  },
+  {
+    "id": "conditionPaire",
+    "class": "observer.ConditionPaire"
+  },
+  {
+    "id": "toujoursVrai",
+    "class": "observer.Vrai"
+  },
+  {
+    "id": "operationPlus1",
+    "class": "observer.OperationPlus",
+    "property.1": "operande",
+    "property.1.param.1": 1
+  },
+  {
+    "id": "operationPlus2",
+    "class": "observer.OperationPlus",
+    "property.1": "operande",
+    "property.1.param.1": 2
+  },
+  {
+    "id": "CommandePlus1Paire",
+    "class": "observer.CommandeEntier",
+    "property.1": "operation",
+    "property.1.param.1": "operationPlus1",
+    "property.2": "condition",
+    "property.2.param.1": "conditionPaire"
+  },
+  {
+    "id": "CommandePlus1",
+    "class": "observer.CommandeEntier",
+    "property.1": "operation",
+    "property.1.param.1": "operationPlus1",
+    "property.2": "condition",
+    "property.2.param.1": "toujoursVrai"
+  },
+  {
+    "id": "CommandePlus2",
+    "class": "observer.CommandeEntier",
+    "property.1": "operation",
+    "property.1.param.1": "operationPlus2",
+    "property.2": "condition",
+    "property.2.param.1": "conditionPaire"
+  },
+  {
+    "verbose": true
+  }
+]

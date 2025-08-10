@@ -1,0 +1,10 @@
+bean.id.1=movieLister
+movieLister.class=question2.MovieLister
+movieLister.property.1=finder
+movieLister.property.1.param=movieFinder
+
+bean.id.2=movieFinder
+movieFinder.class=question2.ColonMovieFinder
+movieFinder.property.1=filename
+movieFinder.property.1.param=movie1.txt
+

@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Entier
+comment1.params=
+comment1.target=int\ getValeur()
+comment2.params=valeur
+comment2.target=void\ setValeur(int)
+comment3.params=obs
+comment3.target=void\ setObserver(java.util.Observer)
+comment4.params=
+comment4.target=java.lang.String\ toString()
+numComments=5

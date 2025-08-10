@@ -1,0 +1,8 @@
+classe.1=question1.Table2
+classe.1.setter.1=setCapacite
+classe.1.setter.1.paramType=java.lang.Integer
+classe.1.setter.1.paramValue=4
+classe.1.setter.2=setListe
+classe.1.setter.2.paramType=java.util.Collection
+
+classe.2=java.util.TreeSet

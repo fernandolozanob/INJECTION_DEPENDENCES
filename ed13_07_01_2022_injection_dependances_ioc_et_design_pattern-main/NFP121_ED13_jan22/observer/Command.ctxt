@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Command
+comment1.params=
+comment1.target=Condition\ getCondition()
+comment2.params=
+comment2.target=Operation\ getOperation()
+comment3.params=condition
+comment3.target=void\ setCondition(Condition)
+comment4.params=operation
+comment4.target=void\ setOperation(Operation)
+comment5.params=t
+comment5.target=void\ execute(java.lang.Object)
+numComments=6

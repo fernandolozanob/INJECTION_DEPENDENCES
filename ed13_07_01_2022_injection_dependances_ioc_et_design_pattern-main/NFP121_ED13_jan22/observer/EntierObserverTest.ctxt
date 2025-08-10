@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=EntierObserverTest
+comment1.params=
+comment1.target=void\ testUnEntierDeuxObservateurs()
+comment2.params=
+comment2.target=void\ testUnEntierAvecCommande()
+comment3.params=
+comment3.target=void\ testUnEntierDeuxObservateursJson()
+comment4.params=
+comment4.target=void\ testUnEntierAvecCommandeJson()
+numComments=5

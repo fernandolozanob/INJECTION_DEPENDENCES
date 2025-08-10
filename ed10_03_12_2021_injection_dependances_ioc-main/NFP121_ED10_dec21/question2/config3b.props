@@ -1,0 +1,9 @@
+classe.1=question2.MovieLister
+classe.1.setter.1=setFinder
+classe.1.setter.1.paramType=question2.MovieFinder
+
+classe.2=question2.ColonMovieFinder
+classe.2.setter.1=setFilename
+classe.2.setter.1.paramType=java.lang.String
+classe.2.setter.1.paramValue=movie1.txt
+

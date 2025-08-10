@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=EntierObserver
+comment1.params=nom
+comment1.target=void\ setNom(java.lang.String)
+comment2.params=src\ o
+comment2.target=void\ update(java.util.Observable,\ java.lang.Object)
+comment3.params=
+comment3.target=java.util.Observable\ getSource()
+numComments=4

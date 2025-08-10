@@ -1,0 +1,7 @@
+bean.id.1=table
+table.class=question1.Table
+table.property.1=capacite
+table.property.1.param=int
+table.property.1.param.value=4
+table.property.2=liste
+table.property.2.param=java.util.ArrayList
